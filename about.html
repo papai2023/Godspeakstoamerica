@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | God Speaks to America</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter', sans-serif;
+background:#fff;
+color:#1a1a1a;
+line-height:1.75;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+font-family: 'Playfair Display', serif;
+font-weight: 700;
+}
+
+.container{
+width:90%;
+max-width:1280px;
+margin:auto;
+}
+
+/* Header Styles */
+header{
+background:#fff;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+text-decoration: none;
+color: #071326;
+}
+
+.logo-img{
+height:50px;
+width:auto;
+}
+
+.logo-text {
+display: flex;
+flex-direction: column;
+}
+
+.logo-text h2 {
+font-size: 1rem;
+line-height: 1.1;
+font-family: 'Inter', sans-serif;
+font-weight: 800;
+letter-spacing: 0.5px;
+text-transform: uppercase;
+}
+
+.logo-text span {
+font-size: 0.65rem;
+letter-spacing: 1px;
+text-transform: uppercase;
+color: #666;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-size:0.9rem;
+font-weight:600;
+transition: 0.3s;
+}
+
+nav a.active {
+color: #071326;
+border-bottom: 2px solid #f9a15c;
+padding-bottom: 5px;
+}
+
+nav a:hover{
+color: #f9a15c;
+}
+
+.give-btn{
+background:#f9a15c;
+color:white;
+padding:12px 24px;
+border-radius:8px;
+font-weight:700;
+text-decoration:none;
+font-size: 0.9rem;
+display: flex;
+align-items: center;
+gap: 8px;
+transition: 0.3s;
+}
+
+.give-btn:hover {
+background: #e88d45;
+transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-about {
+padding: 60px 0 100px; /* Reduced top padding to move content up */
+background: linear-gradient(to right, #fff 50%, #fffbf8 50%);
+overflow: hidden;
+}
+
+.hero-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 60px;
+align-items: flex-start; /* Align items to top */
+}
+
+.hero-content {
+padding-top: 20px;
+}
+
+.hero-content span.sub {
+color: #f9a15c;
+font-weight: 800;
+letter-spacing: 2px;
+font-size: 0.8rem;
+text-transform: uppercase;
+margin-bottom: 15px;
+display: block;
+}
+
+.hero-content h1 {
+font-size: 3.8rem; /* Slightly smaller for long bio */
+line-height: 1.1;
+color: #071326;
+margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+color: #f9a15c;
+}
+
+.hero-content .divider {
+width: 50px;
+height: 3px;
+background: #f9a15c;
+margin-bottom: 30px;
+}
+
+.hero-content p {
+font-size: 1.05rem;
+color: #555;
+line-height: 1.8;
+max-width: 580px; /* Wider for bio text */
+margin-bottom: 20px;
+}
+
+.hero-image img {
+width: 100%;
+height: auto;
+border-radius: 20px;
+}
+
+/* Vision Section */
+.vision-section {
+padding: 120px 0;
+background: #fff;
+position: relative;
+overflow: hidden;
+}
+
+.vision-section::before {
+content: '';
+position: absolute;
+top: 0;
+left: -100px;
+width: 60%;
+height: 100%;
+background: radial-gradient(circle at 0% 0%, transparent 0%, transparent 70%, rgba(249, 161, 92, 0.03) 71%, rgba(249, 161, 92, 0.03) 72%, transparent 73%);
+z-index: 0;
+pointer-events: none;
+}
+
+.vision-grid {
+display: grid;
+grid-template-columns: 1fr 1.6fr;
+gap: 80px;
+align-items: center;
+}
+
+.vision-text span.sub {
+color: #f9a15c;
+font-weight: 800;
+letter-spacing: 2px;
+font-size: 0.8rem;
+text-transform: uppercase;
+margin-bottom: 15px;
+display: block;
+}
+
+.vision-text h2 {
+font-size: 4rem;
+line-height: 1.1;
+color: #071326;
+margin-bottom: 25px;
+}
+
+.vision-text h2 span {
+color: #f9a15c;
+}
+
+.vision-text .divider {
+width: 50px;
+height: 3px;
+background: #f9a15c;
+margin-bottom: 30px;
+}
+
+.vision-text p {
+font-size: 1.1rem;
+color: #555;
+line-height: 1.8;
+margin-bottom: 40px;
+}
+
+.vision-actions {
+display: flex;
+align-items: center;
+gap: 25px;
+}
+
+.btn-dark {
+background: #071326;
+color: white;
+padding: 16px 32px;
+border-radius: 8px;
+font-weight: 700;
+text-decoration: none;
+display: flex;
+align-items: center;
+gap: 10px;
+transition: 0.3s;
+}
+
+.btn-dark:hover {
+background: #0a1d3a;
+transform: translateY(-3px);
+}
+
+.btn-text {
+color: #f9a15c;
+font-weight: 700;
+text-decoration: none;
+border-bottom: 2px solid #f9a15c;
+padding-bottom: 2px;
+}
+
+/* Cards Grid */
+.cards-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 25px;
+}
+
+.card {
+background: white;
+padding: 35px;
+border-radius: 16px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+border-left: 5px solid #f9a15c;
+display: flex;
+flex-direction: column;
+gap: 20px;
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+overflow: hidden;
+max-height: 400px; /* Initial height */
+}
+
+.card.expanded {
+max-height: 2000px; /* Large enough for full content */
+}
+
+.card .full-content {
+display: none;
+opacity: 0;
+transition: opacity 0.4s ease;
+}
+
+.card.expanded .full-content {
+display: block;
+opacity: 1;
+margin-top: 10px;
+}
+
+.card.expanded .brief {
+display: none;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.card-header {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.card-icon {
+width: 50px;
+height: 50px;
+background: #fff5ed;
+color: #f9a15c;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.4rem;
+}
+
+.card h4 {
+font-size: 1.3rem;
+color: #071326;
+}
+
+.card p {
+color: #666;
+font-size: 0.95rem;
+line-height: 1.6;
+}
+
+.card .see-more {
+color: #f9a15c;
+text-decoration: none;
+font-weight: 800;
+font-size: 0.85rem;
+letter-spacing: 0.5px;
+margin-top: auto;
+}
+
+/* Commitment Section */
+.commitment {
+padding: 80px 0;
+background: #fffaf5;
+border-radius: 30px;
+margin: 0 5%;
+}
+
+.commitment-grid {
+display: grid;
+grid-template-columns: 1fr 0.5fr 1fr;
+gap: 40px;
+align-items: center;
+text-align: center;
+}
+
+.commitment-box span.sub {
+color: #f9a15c;
+font-weight: 700;
+letter-spacing: 1.5px;
+font-size: 0.75rem;
+text-transform: uppercase;
+margin-bottom: 10px;
+display: block;
+}
+
+.commitment-box h3 {
+font-size: 2.2rem;
+color: #071326;
+margin-bottom: 20px;
+}
+
+.commitment-box p {
+color: #666;
+font-size: 1rem;
+line-height: 1.6;
+max-width: 400px;
+margin: auto;
+}
+
+.commitment-icon img {
+width: 120px;
+height: auto;
+}
+
+/* Bottom CTA */
+.bottom-cta {
+margin: 60px 5% 100px;
+padding: 30px 50px;
+background: #fff;
+border-radius: 15px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.cta-left {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+.cta-icon {
+font-size: 2.5rem;
+color: #f9a15c;
+}
+
+.cta-text h3 {
+font-size: 1.6rem;
+color: #071326;
+}
+
+.cta-text p {
+color: #666;
+font-size: 1rem;
+}
+
+.btn-orange {
+background: #f9a15c;
+color: white;
+padding: 14px 30px;
+border-radius: 8px;
+font-weight: 700;
+text-decoration: none;
+display: flex;
+align-items: center;
+gap: 10px;
+transition: 0.3s;
+}
+
+.btn-orange:hover {
+background: #e88d45;
+transform: translateX(5px);
+}
+
+@media (max-width: 980px) {
+.hero-grid, .vision-grid, .commitment-grid {
+grid-template-columns: 1fr;
+text-align: center;
+}
+
+.hero-content h1, .vision-text h2 {
+font-size: 3rem;
+}
+
+.hero-content p, .hero-content .divider, .vision-text .divider {
+margin: 0 auto 30px;
+}
+
+.hero-image, .commitment-icon {
+order: -1;
+}
+
+.cards-grid {
+grid-template-columns: 1fr;
+}
+
+.bottom-cta {
+flex-direction: column;
+gap: 30px;
+text-align: center;
+}
+
+.cta-left {
+flex-direction: column;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container navbar">
+<a href="gta.html" class="logo">
+<img src="logo.png" alt="Logo" class="logo-img">
+</a>
+
+<nav>
+<ul>
+<li><a href="gta.html">Home</a></li>
+<li><a href="about.html" class="active">About</a></li>
+<li><a href="#ministries">Ministries</a></li>
+<li><a href="#resources">Resources</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<a href="#donate" class="give-btn">Give Now <span>→</span></a>
+</div>
+</header>
+
+<section class="hero-about">
+<div class="container hero-grid">
+<div class="hero-content">
+<span class="sub">About Us</span>
+<h1>Dr. Justus &<br><span>Jemimah Musyoka</span></h1>
+<div class="divider"></div>
+<p>
+Justus and Jemimah are Kenyan missionaries to the United States of America, based in Toledo, Ohio, and are the founders of God Speaks to America. They each got saved in 1971 during their third years of high school. US missionaries later prepared each of them for the Christian ministry.
+</p>
+<p>
+Married in December of 1976, they have been blessed with seven children by birth and marriage, and nine grandchildren, all of whom live in Kenya.
+</p>
+<p>
+After serving the Lord in their country for over thirty years and founding Eternal Life Church International, Kenya, in 1999, the Lord called them to move to the USA in 2007 to serve Him here. When they arrived in America, the Lord laid in their hearts a heavy burden for this nation’s spiritual revival and gave them an urgent message of national spiritual revival for the church in America.
+</p>
+<p>
+Justus attended Winebrenner Theological Seminary, Findlay, Ohio, USA, and The University of Toledo, Toledo, Ohio, USA. Jemimah attended Winebrenner Theological Seminary, Findlay, Ohio. USA.
+</p>
+</div>
+
+<div class="hero-image">
+<img src="about.jpeg" alt="Founders">
+</div>
+</div>
+</section>
+
+<section class="vision-section">
+<div class="container vision-grid">
+<div class="vision-text">
+<span class="sub">Our Vision</span>
+<h2>A Spiritually<br>Revived <span>America</span></h2>
+<div class="divider"></div>
+<p>
+We envision a spiritually revived America in which God’s Kingdom will be paramount in the lives of most Americans; in which biblical and Christian tenets and principles will prevail in all aspects of American society.
+</p>
+
+<div class="vision-actions">
+<a href="about.html" class="btn-dark">Learn More <span>→</span></a>
+<a href="#vision" class="btn-text">See More <span>→</span></a>
+</div>
+</div>
+
+<div class="cards-grid">
+<div class="card">
+<div class="card-header">
+<div class="card-icon">👤</div>
+<h4>Our Mission</h4>
+</div>
+<p class="brief">Promoting the Lordship of Jesus Christ and advocating for national spiritual revival through faith and biblical righteousness.</p>
+<div class="full-content">
+<p>Our mission is to promote the Lordship of our Lord Jesus Christ and salvation from sin and spiritual death through faith in his name, by using every effective and acceptable means available.</p>
+<p>We seek to pray for, proclaim, and advocate for national spiritual revival in the United States of America, as well as encourage the church in America to do the same.</p>
+<p>Finally, our mission is to promote biblical righteousness, justice, and peace, by living according to the teaching of Scripture and encouraging others to do the same.</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div class="card-icon">✉️</div>
+<h4>Open Letter 1</h4>
+</div>
+<p class="brief">"There is a new generation in America that does not know the Lord!" — Addressing the decline of Judeo-Christian values.</p>
+<div class="full-content">
+<p><strong>An Open Letter to God’s Church in America 1</strong></p>
+<p>“There is a new generation in America that does not know the Lord!”</p>
+<p>Spiritual trends in America today vividly point us to some two biblical passages. In Exodus 1:6-10, a new king arose in Egypt who did not know Joseph and Israel who had been loved and favored by the previous kings. The new king and his people made the jews slaves and cruelly persecuted them. Again, in Judges 2:7-12, a new generation of Israelites arose after the death of Joshua, who did not know the Lord nor the mighty deeds he had done for Israel. The new generation followed the gods of the people of the land instead of following Jehovah, the God of Israel, who had delivered them from their bondage in Egypt. These biblical occurrences demonstrated what always happens when one generation fails to pass their values to the next generation, which is exactly what appears to be happening in the United States of America today. New generations are coming up in America who do not embrace the spiritual values of previous generations. People in this country have historically embraced biblical and Christian values, but the new generations have departed from that tradition. Of course, there remains some credible evidences of spiritual strength in America, such as strong congregations, vibrant ministries, outstanding Bible seminaries, and some encouraging statistics about Christianity in the United States from time to time. This spiritual strength, however, is not increasing but decreasing! Moreover, the systems that are meant to transmit the faith and values of today’s believers to upcoming generations are systematically crumbling in American society, as has been the case in other western societies.</p>
+<p>High divorce rates, non-traditional family structures, challenges in sexual identity, and marriage practices that are inconsistent with the traditional norms, have effectively limited the family’s role in shaping the values of emerging generations in America. The educational curriculums of many American institutions do not have space for God, the Bible, and Christianity, and are advancing worldly and anti-God philosophies. Many church bodies in America have become plainly irreligious, some of them actually treading on borderline apostasy, after adopting biblically erroneous teachings. Much of today’s American media has increasingly reflected secular and progressive agendas that challenge traditional Christian values, often framing religious symbols and teachings as outdated or divisive. This shift has been evident in coverage that sidelines biblical references, downplays religious traditions, and prioritizes secular narratives over faith-based perspectives. Such trends, among others, are the spiritual pitfalls contributing to the sky-rocketing decline of America’s Judeo-Christian history. This should worry the American church because, unless these trend change, there will no longer be any means of transmitting Christianity to upcoming American generations. When children grow up under such conditions, they lack faith in God, his Word, and Christian values. Without the traditional faith and values of their parents, these upcoming generations become time bombs that soon explode into huge fireballs of rebellion against their parents and society. And once the new generations outnumber the older generations, their faithlessness and misguided values become the culture of the land. This is how a Christian nation becomes a heathen nation. May this never happen to America, the homeland of our spiritual parents!</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div class="card-icon">🖋️</div>
+<h4>Open Letter 2</h4>
+</div>
+<p class="brief">"The next revolution in America must be a spiritual revolution!" — A call to prayer, fasting, and spiritual awakening.</p>
+<div class="full-content">
+<p><strong>An Open Letter to God’s Church in America 2</strong></p>
+<p>“The next revolution in America must be a spiritual revolution!”</p>
+<p>Fellow saints in America, are you concerned about what America might look like, forty years from now? I am too. Unless current trends are reversed in due time, there is reasonable cause to be concerned about America’s spiritual future. To illustrate it, just think of a ship that is sinking one inch an hour. At that rate, the impact of the sinking will definitely be ignorable for quite a while, but certainly not indefinitely, as the actual danger gradually and eventually becomes evident with time! The American church, therefore, must not be duped or fooled by the presence of numerous mega churches, TV and other ministries, and theological seminaries, among others. The painful truth is that American Christianity has been consistently declining, and it will not be long before the ugly realities begin to be evident. But our God is sovereign and all powerful and with him nothing is impossible. Children of God in America, we can believe God for revival in this nation. Joshua 6:1-2 says: “Now Jericho was securely shut up because of the children of Israel; none went out, and none came in. And the Lord said to Joshua: “See! I have given Jericho into your hand, its king, and the mighty men of valor” (nkjv). Note that it was not necessary for the gates of Jericho to be open or the city’s walls to be weak, for God to assure Joshua and Israel that he had given the city to them! God is the Almighty God of all creation and does not need the conditions to be right before he can accomplish his will! Therefore, it is not necessary at all, for Americans to believe or cooperate with you regarding national revival! Sixteenth century Reformer, John Knox, once cried in prayer, Lord “give me Scotland or I die!” In the same manner, some believers in this lovely country just need to cry to the Living God, “O Lord God, please give me America or I will die!” You must petition the Almighty God for revival and salvation in America. The next revolution in the USA must be a spiritual revolution!</p>
+<p>Beloved brethren, the Kingdom of God, which now reigns in our hearts and in our lives through the lordship of Christ, will ultimately prevail over all other kingdoms. The gates of hell anywhere, including America, have no power over the Kingdom of God. American society does not possess the power to conquer Christ’s church! By the grace of God, you will reverse all evil trends in your nation, win your people to the Kingdom of God, and turn America upside down, because God will be on your side. It is “not by might nor by power,” but by His Spirit. May you open your spiritual eyes and recognize your time of divine visitation. The spiritual fire in many American sanctuaries must spill out into the neighborhoods. Holy fire will always initiates the deliverance of souls! American churches must not celebrate within their walls while Americans die spiritually out in the streets! Declare a time of prayer and fasting. Declare night prayer vigils. Cry to God to pour his Spirit upon America for national spiritual hunger, thirst, and repentance. Pray for the sanctity of marriage, the family, and human life. Pray for the restoration of God’s word and Christian values in America’s educational curriculum. Pray for God’s protection and empowerment of his remnant in this land. Pray for love and unity among you, for God is not white, black or colored; nor is he a democrat, republican, or independent! God is the Living, Eternal, and Almighty God, the Maker of the universe, Author of life, Sovereign King, and the Ultimate Judge. Pray as the Spirit leads you. Receive the Holy Spirit and passion greater than was in your fellow Americans during the Revolution, Civil War, and Civil Rights Movements. Again, the next revolution in America must be a national spiritual revival. God bless America!</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div class="card-icon">👥</div>
+<h4>Activities & Beliefs</h4>
+</div>
+<p class="brief">Preaching faith, advocating for America's Christian foundation, and mobilizing outreach through media and church visits.</p>
+<div class="full-content">
+<p>We preach faith in Jesus Christ as Savior of all mankind from their sins and urge all to commit themselves to faith in Him for the salvation of their souls.</p>
+<p>We advocate that the Christian faith is the actual root of America’s greatness, the cure for America’s societal ills, and the hope of America’s future. We believe government is ordained of God and respect all branches of government in the United States.</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div class="card-icon">🔔</div>
+<h4>Open Letter 3</h4>
+</div>
+<p class="brief">"God's church in America must cry to God for national spiritual revival!" — Urging the body of Christ to focus on corporate prayer.</p>
+<div class="full-content">
+<p><strong>An Open Letter to God’s Church in America 3</strong></p>
+<p>“God's church in America must cry to God for national spiritual revival!”</p>
+<p>While the American Church has done and continues to do great work in foreign nations, helping and evangelizing many nations, the church must now also direct her focus back home. There is urgent need for the body of Christ in America to hold corporate prayer times, specifically for national spiritual revival in America. Three critical spiritual factors make it urgent for the church in America to call for corporate times of prayer for national spiritual revival. First, the escalating levels of ungodliness and sin in America today should be an obvious indicator of the church’s need to cry to God for national spiritual revival. Second, the rising numbers of non-religious and anti-God Americans, and the increasing speed with which traditional Christian values are being replaced by secularism, should serve as other clear alerts to the church in America. Finally, the growing difficulty of transmitting the Christian faith to upcoming American generations should deeply concern the church in America. Spiritual trends in today’s American society clearly indicate that the systems that have traditionally been used to pass Christian values from one generation to the next are quickly crumbling and becoming unreliable. While the family remains the core of society, it is now often characterized by single parents, high divorce rates, and non-traditional marital and parenting practices. The traditional role of families as centers for nurturing and teaching Christian values is therefore significantly declining. Education in America, on the other hand, is increasingly secularized and often excludes biblical and Christian perspectives. The resulting gap in spiritual guidance in America is now being filled by a media that is increasingly irreligious and anti-God. Consequently, many upcoming generations of Americans are now effectively insulated from the Christian faith. It is as if a new generation of Americans is coming up who do not know the Lord. All of these factors combined clearly signal that the future of Christianity in America is under siege. Unless something happens to reverse these trends, America will continue to drift away from her rich Judeo-Christian heritage and historical spiritual roots and eventually become a pagan nation. But there is hope! The God of all flesh, who has in the past visited many other nations with revival, is still on the throne. The Lord can visit the United States of America with a mighty move of his Spirit, if the church in America will call upon his name. The American church must wake up and face these spiritual challenges with a renewed sense of urgency and dependence on God. The church must believe God for a national spiritual revival that will turn the hearts of Americans back to Him. The next great movement in America must be a national spiritual revival!</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div class="card-icon">🔥</div>
+<h4>Open Letter 4</h4>
+</div>
+<p class="brief">"Now is the time to petition the Lord for passion for national spiritual revival." — Seeking Spirit-driven power and transformation.</p>
+<div class="full-content">
+<p><strong>An Open Letter to God’s Church in America 4</strong></p>
+<p>“Now is the time to petition the Lord for passion for national spiritual revival.”</p>
+<p>Throughout the history of the church, anyone who has been used of God to bring about revival, including the early church saints, has had Spirit-driven power and passion. Our Lord promised his church in Acts 1:8, “But you shall receive power when the Holy Spirit has come upon you; and you shall be witnesses to Me in Jerusalem, and in all Judea and Samaria, and to the end of the earth.” And on the day of Pentecost, the Spirit of God filled and empowered the early church, and by His passion and power, this community of believers “turned the world upside down” for the Kingdom of God (Acts 17:6). The Holy Spirit gave them, as He gives us today, unstoppable power and passion in their faith and witness of our Lord Jesus Christ.</p>
+<p>The power of the Holy Spirit grants believers passion for persistence, zeal, boldness, and fearlessness. Passionate believers excel in the business of God’s Kingdom. Indeed passion is essential in any serious commitment, even in the secular world. Passionate spouses and parents have succeeded in their marriages and families. Passionate entrepreneurs have built great business empires. Passionate revolutionaries have conquered the world, freed their nations, and transformed their societies. If men and women, by their natural passion, can achieved so much, surely the passion of the Holy Spirit within us as God’s children will do untold exploits.</p>
+<p>Through the power and passion of the Holy Spirit, the early Church believers devotedly witnessed Jesus Christ to their world, joyfully suffering arrests, beatings, stoning, and death, for his name. Throughout history, men and women filled and moved by the Holy Spirit have boldly testified of Jesus Christ and suffered all kinds of persecution and death for the sake of the Kingdom of God. Our Lord Jesus Christ is the same, yesterday, today, and forever, and each one of us today has got the capacity to do all these things by the power of the Holy Spirit. Spiritual triumph is “not by might nor by power,” but by the Spirit of the Lord (Zech. 4:1).</p>
+<p>Besides, the spiritual forces of evil are so aggressively fighting to capture America. That is why the traditional Judeo-Christian America is disappearing! The difference between a Christian America and a pagan America now appears to be one generation away. Hence, some gigantic national spiritual transformation must take place in America before it is too late! In the absence of such a spiritual revolution, the United States of America may soon no longer be a Christian nation! The spiritual fate of millions of souls in the United States of America is at stake. Let us ask the Holy Spirit to clothe us ‘with power from on high” (Luke 24:49) to turn America upside down (Acts 17:6) for the Kingdom of God! Time is not on our side!</p>
+</div>
+<a href="javascript:void(0)" class="see-more" onclick="toggleCard(this)">SEE MORE →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="commitment">
+<div class="container commitment-grid">
+<div class="commitment-box">
+<span class="sub">Our Commitment</span>
+<h3>Standing on God's Word</h3>
+<p>
+Everything we do is rooted in Scripture and led by prayer. We stand for truth, righteousness, and the moral and spiritual renewal of our nation.
+</p>
+</div>
+
+<div class="commitment-icon">
+<!-- Placeholder for the cross/bible icon in image -->
+<div style="font-size: 80px; color: #071326; background: white; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: auto; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">✝️</div>
+</div>
+
+<div class="commitment-box">
+<span class="sub">Our Call</span>
+<h3>Revival Starts With Us</h3>
+<p>
+We believe every believer has a role to play in seeking God and advancing His Kingdom in our communities, our nation, and beyond.
+</p>
+</div>
+</div>
+</section>
+
+<div class="bottom-cta">
+<div class="cta-left">
+<div class="cta-icon">🙏</div>
+<div class="cta-text">
+<h3>Join Us in Prayer and Action</h3>
+<p>Let's seek God together for a spiritually revived America.</p>
+</div>
+</div>
+<a href="#contact" class="btn-orange">Get Involved <span>→</span></a>
+</div>
+
+<script>
+function toggleCard(btn) {
+    const card = btn.closest('.card');
+    const isExpanded = card.classList.contains('expanded');
+    
+    if (isExpanded) {
+        card.classList.remove('expanded');
+        btn.innerHTML = 'SEE MORE →';
+    } else {
+        card.classList.add('expanded');
+        btn.innerHTML = 'SEE LESS ↑';
+    }
+}
+</script>
+
+</body>
+</html>
